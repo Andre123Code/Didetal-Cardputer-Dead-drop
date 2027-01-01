@@ -1,0 +1,3 @@
+subjectAltName=IP:192.168.4.1,DNS:dead-drop.local
+extendedKeyUsage=serverAuth
+keyUsage=digitalSignature,keyEncipherment

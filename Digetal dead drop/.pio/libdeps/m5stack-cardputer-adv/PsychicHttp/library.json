@@ -1,0 +1,46 @@
+{
+  "name": "PsychicHttp",
+  "version": "3.1.2",
+  "description": "Arduino style wrapper around ESP-IDF HTTP library. HTTP server with SSL + websockets. Works on esp32 and probably esp8266",
+  "keywords": "network,http,https,tcp,ssl,tls,websocket,espasyncwebserver",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoeken/PsychicHttp"
+  },
+  "authors": [
+    {
+      "name": "Zach Hoeken",
+      "email": "hoeken@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "examples": [
+    {
+      "name": "platformio",
+      "base": "examples/pio-arduino",
+      "files": [
+        "src/main.cpp"
+      ]
+    }
+  ],
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": [
+    {
+      "owner": "bblanchon",
+      "name": "ArduinoJson",
+      "version": "^7.4.3"
+    }
+  ],
+  "export": {
+    "include": [
+      "examples/pio-arduino",
+      "src",
+      "library.json",
+      "library.properties",
+      "LICENSE",
+      "README.md"
+    ]
+  }
+}
